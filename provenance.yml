@@ -11,12 +11,21 @@ artifacts:
   agentic-access/bindbee-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/bindbee-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   asyncapi/bindbee-webhooks.yml:
     method: searched
     evidence: declared in the artifact
   authentication/bindbee-authentication.yml:
     method: searched
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/bindbee-candidates-api.opencollection.json:
     method: derived
     evidence: openapi/bindbee-candidates-api
@@ -56,8 +65,14 @@ artifacts:
   conventions/bindbee-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/bindbee-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/bindbee-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/bindbee-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/bindbee-problem-types.yml:
     method: derived
@@ -102,6 +117,9 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   integrations/_index.yml:
@@ -176,7 +194,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -240,6 +258,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/bindbee-lifecycle.yml:
@@ -597,6 +618,9 @@ artifacts:
   plans/bindbee-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
+  privacy/bindbee-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/bindbee-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -629,6 +653,9 @@ artifacts:
     evidence: no authorship recorded
   sla/bindbee-sla.yml:
     method: searched
+    evidence: declared in the artifact
+  terms/bindbee-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/bindbee-vocabulary.yaml:
     method: unknown
